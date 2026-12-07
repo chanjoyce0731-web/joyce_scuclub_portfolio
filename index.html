@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>詹芷菱 Joyce Chan｜面試作品集</title>
+<meta name="description" content="詹芷菱 Joyce Chan — 東吳大學企業管理學系｜資料科學系輔系｜商業分析社社長｜ASUS HQ Digital Content Strategy &amp; Social Media Marketing Intern">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#2563eb; --navy-d:#0d1b2a; --ink:#0f172a; --muted:#475569;
+  --bg:#f8fafc; --card:#fff; --line:#e2e8f0; --accent:#38bdf8; --sky:#3b82f6; --indigo:#6366f1;
+  --r:18px; --shadow:0 10px 30px -12px rgba(13,27,42,.22);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{font-family:'Inter','Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif;color:var(--ink);background:var(--bg);line-height:1.75;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+section{padding:88px 0}
+.eyebrow{font:700 12px/1 'Inter',sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--sky);margin-bottom:12px}
+h2{font-size:clamp(26px,4vw,38px);line-height:1.25;font-weight:900;color:var(--navy-d);margin-bottom:12px}
+.lead{color:var(--muted);max-width:720px;margin-bottom:40px}
+
+/* nav */
+nav{position:fixed;inset:0 0 auto 0;z-index:50;background:rgba(13,27,42,.9);backdrop-filter:blur(10px);color:#fff}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+nav b{font-weight:800;letter-spacing:.02em}
+nav ul{display:flex;gap:4px;list-style:none;overflow-x:auto;scrollbar-width:none}
+nav ul::-webkit-scrollbar{display:none}
+nav a.l{display:block;padding:6px 12px;border-radius:99px;font-size:14px;text-decoration:none;color:#cbd5f5;white-space:nowrap;transition:.2s}
+nav a.l:hover,nav a.l.on{background:rgba(255,255,255,.14);color:#fff}
+@media(max-width:760px){nav b{display:none}}
+
+/* hero */
+.hero{background:radial-gradient(1000px 600px at 80% 10%,rgba(99,102,241,.28) 0%,transparent 60%),linear-gradient(135deg,#0d1b2a 0%,#1b2e4b 55%,#1a3a6b 100%);color:#fff;padding:120px 0 80px;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.25fr .75fr;gap:48px;align-items:center}
+.hero .tag{display:inline-block;padding:6px 14px;border:1px solid rgba(255,255,255,.3);border-radius:99px;font-size:13px;color:#dbe4ff;margin-bottom:22px}
+.hero h1,h2,nav b{font-family:"Playfair Display","Noto Sans TC",serif}
+.hero h1{font-size:clamp(40px,7vw,72px);line-height:1.1;font-weight:900;letter-spacing:-.01em}
+.hero h1 span{display:block;font-family:"Playfair Display",serif;font-style:normal;font:600 clamp(20px,3vw,28px)/1.4 'Inter',sans-serif;color:var(--accent);margin-top:10px;letter-spacing:.02em}
+.hero p.sub{margin:24px 0 12px;font-size:18px;color:#e6ebff;max-width:600px;line-height:1.9}
+.hero p.sub2{font-size:16px;color:#b9c6f2;max-width:560px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:99px;font-weight:700;font-size:15px;text-decoration:none;transition:.2s}
+.btn.p{background:var(--accent);color:#1b1b1b}.btn.p:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(242,183,5,.4)}
+.btn.g{border:1.5px solid rgba(255,255,255,.4);color:#fff}.btn.g:hover{background:rgba(255,255,255,.1)}
+.portrait{position:relative;justify-self:center;width:min(340px,80%)}
+.portrait::before{content:"";position:absolute;inset:18px -18px -18px 18px;border:2px solid var(--accent);border-radius:28px}
+.portrait img{position:relative;border-radius:28px;aspect-ratio:4/5;object-fit:cover;object-position:50% 12%;box-shadow:0 30px 60px -20px rgba(0,0,0,.6)}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.portrait{order:-1;width:220px}}
+
+
+/* about */
+.about{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.abt{color:#323754;margin-bottom:14px}
+.quote{font-size:22px;line-height:1.6;font-weight:700;color:var(--navy-d);border-left:5px solid var(--accent);padding-left:20px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.chip{padding:6px 14px;background:#dbeafe;color:#1d4ed8;border-radius:99px;font-size:14px;font-weight:600}
+.edu{display:grid;gap:12px}
+.edu div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px}
+.edu b{display:block;color:var(--navy)}.edu span{font-size:14px;color:var(--muted)}
+@media(max-width:860px){.about{grid-template-columns:1fr}}
+
+/* timeline */
+.tl{position:relative;padding-left:28px;border-left:2px solid var(--line)}
+.tl article{position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px 24px;margin-bottom:18px;transition:.25s}
+.tl article:hover{box-shadow:var(--shadow);transform:translateX(4px)}
+.tl article::before{content:"";position:absolute;left:-37px;top:26px;width:14px;height:14px;border-radius:50%;background:var(--navy);border:3px solid var(--bg)}
+.tl article.now::before{background:var(--accent);box-shadow:0 0 0 6px rgba(56,189,248,.3)}
+.tl .when{font:600 13px 'Inter';color:var(--sky)}
+.tl h3{font-size:19px;color:var(--navy-d);margin:2px 0 6px}
+.tl h3 small{font-weight:500;color:var(--muted);font-size:15px}
+.tl ul{padding-left:18px;color:#323754;font-size:15px}
+.tl li{margin:3px 0}
+
+/* project cards */
+.proj{background:var(--card);border-radius:24px;box-shadow:var(--shadow);overflow:hidden;margin-bottom:32px;display:grid;grid-template-columns:1fr 1fr}
+.proj:nth-child(even) .pbody{order:2}
+.pbody{padding:34px}
+.badge{display:inline-block;background:#dbeafe;color:#1d4ed8;padding:4px 12px;border-radius:99px;font-size:12px;font-weight:700;margin-bottom:12px}
+.badge.gold{background:#eef2ff;color:#4338ca}
+.proj h3{font-size:24px;color:var(--navy-d);line-height:1.35;margin-bottom:6px}
+.role{color:var(--muted);font-size:14px;margin-bottom:14px}
+.star{display:grid;gap:10px;font-size:15px}
+.star p b{display:inline-block;min-width:3.2em;color:var(--navy);font-weight:800}
+.kpis{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.kpis span{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:8px 12px;font-size:13px;color:var(--muted)}
+.kpis span b{display:block;font:800 20px 'Inter';color:var(--navy)}
+.gal{display:grid;gap:6px;padding:6px;background:#eef2f9;grid-template-columns:1fr 1fr;align-content:start}
+.gal button{border:0;padding:0;background:none;cursor:zoom-in;overflow:hidden;border-radius:14px;min-height:150px}
+.gal button:first-child{grid-column:1/-1}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .4s;max-height:300px}
+.gal button:first-child img{max-height:340px}
+.gal button:hover img{transform:scale(1.05)}
+.gal.contain img{object-fit:contain;background:#fff}
+.gal.two button:first-child{grid-column:auto}
+.gal.two img{max-height:360px!important}
+@media(max-width:860px){.proj{grid-template-columns:1fr}.proj:nth-child(even) .pbody{order:0}}
+
+
+.vid{position:relative;grid-column:1/-1;aspect-ratio:16/9;background:#0d1b2a;border-radius:14px;overflow:hidden}
+.vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.gal.vidg{grid-template-columns:repeat(3,1fr)}
+.gal.vidg button{min-height:110px}
+.vlink{grid-column:1/-1;font-size:13px;color:var(--navy);text-decoration:none;font-weight:600;padding:2px 6px}
+.pair.vp{grid-template-columns:2fr 1fr}
+.pair.vp .vid{grid-column:auto;aspect-ratio:auto;height:240px;border-radius:0}
+.card .lk{display:inline-block;margin-top:8px;font-size:13px;font-weight:600;color:var(--navy);text-decoration:none}
+@media print{.vid iframe{display:none}.vid{aspect-ratio:auto;height:0}}
+/* mini cards */
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.card>button{aspect-ratio:auto!important;height:240px}
+.pair{height:240px;display:grid;grid-template-columns:1fr 1fr;gap:2px}
+.pair button{border:0;padding:0;cursor:zoom-in;background:none;overflow:hidden;height:240px}
+.pair img{width:100%;height:100%;object-fit:cover}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:.25s}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.card>button{border:0;padding:0;cursor:zoom-in;background:none;aspect-ratio:16/10;overflow:hidden}
+.card>button img{width:100%;height:100%;object-fit:cover}
+.card .cb{padding:18px 20px 22px}
+.card h3{font-size:18px;color:var(--navy-d)}
+.card .role{margin:2px 0 8px}
+.card p{font-size:14.5px;color:#323754}
+@media(max-width:760px){.cards{grid-template-columns:1fr}}
+
+/* BAC data */
+.bac{background:linear-gradient(135deg,#0d1b2a 0%,#1b2e4b 60%,#1a3a6b 100%);color:#fff;border-radius:28px;padding:44px;margin-bottom:32px}
+.bac h3{font-size:26px;margin-bottom:6px}
+.bac .role{color:#b9c6f2}
+.bac .kp{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:26px 0}
+.bac .kp div{background:rgba(255,255,255,.08);border-radius:14px;padding:16px;text-align:center}
+.bac .kp b{display:block;font:800 32px 'Inter';color:var(--accent)}
+.bac .kp small{color:#d6defa;font-size:13px}
+.bac .cols{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.bac ul{padding-left:18px;color:#e5ebff;font-size:15px}.bac li{margin:6px 0}
+.bac h4{margin-bottom:8px;color:#fff}
+.bac .src{margin-top:22px;font-size:12px;color:#9fb0e6}
+.bac .gal{background:rgba(255,255,255,.08);border-radius:16px;margin-top:26px;grid-template-columns:repeat(3,1fr)}
+.bac .gal button:first-child{grid-column:auto}
+@media(max-width:860px){.bac{padding:28px}.bac .kp{grid-template-columns:1fr 1fr}.bac .cols{grid-template-columns:1fr}}
+
+/* skills */
+.skills{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.bar{margin-bottom:18px}
+.bar div:first-child{display:flex;justify-content:space-between;font-weight:600;margin-bottom:6px}
+.bar .t{height:10px;background:#dfe5f6;border-radius:99px;overflow:hidden}
+.bar .t i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--navy),var(--sky));border-radius:99px;transition:width 1.2s cubic-bezier(.2,.8,.2,1)}
+.on-view .bar .t i{width:var(--w)}
+@media(max-width:860px){.skills{grid-template-columns:1fr}}
+
+/* plan */
+.plan{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;counter-reset:s}
+.plan div{background:var(--card);border-radius:var(--r);padding:26px;border-top:5px solid var(--navy);box-shadow:var(--shadow)}
+.plan div:nth-child(2){border-color:var(--sky)}.plan div:nth-child(3){border-color:var(--accent)}
+.plan small{font:700 12px 'Inter';letter-spacing:.12em;color:var(--sky)}
+.plan h3{margin:6px 0 8px;color:var(--navy-d)}
+.plan p{font-size:15px;color:#323754}
+@media(max-width:860px){.plan{grid-template-columns:1fr}}
+
+/* certs */
+.certs{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:14px}
+.certs button{border:1px solid var(--line);background:#fff;border-radius:14px;padding:8px;cursor:zoom-in;text-align:center;transition:.2s}
+.certs button:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.certs img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:top;border-radius:8px}
+.certs span{display:block;font-size:13px;font-weight:600;margin-top:8px;color:var(--navy-d)}
+
+/* contact */
+.contact{background:linear-gradient(135deg,#0d1b2a 0%,#1b2e4b 60%,#1a3a6b 100%);color:#fff;text-align:center;padding:90px 0 60px}
+.contact h2{color:#fff}.contact p{color:#d6defa;margin-bottom:28px}
+.contact .btns{justify-content:center}
+footer{background:#0d1b2a;color:#8da0dd;text-align:center;font-size:13px;padding:18px}
+
+/* lightbox */
+#lb{position:fixed;inset:0;background:rgba(5,10,30,.92);display:none;align-items:center;justify-content:center;z-index:100;padding:24px}
+#lb.open{display:flex}
+#lb img{max-height:92vh;max-width:94vw;border-radius:10px;box-shadow:0 20px 60px #000}
+#lb button{position:absolute;background:rgba(255,255,255,.14);color:#fff;border:0;width:46px;height:46px;border-radius:50%;font-size:22px;cursor:pointer}
+#lb .x{top:18px;right:18px}#lb .pv{left:18px;top:50%}#lb .nx{right:18px;top:50%}
+
+.rv{opacity:0;transform:translateY(24px);transition:.7s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}.bar .t i{transition:none}}
+@media print{.bar .t i{width:var(--w)!important}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}nav,#lb{display:none}.rv{opacity:1;transform:none}section{padding:30px 0}.proj,.card,.tl article{break-inside:avoid}}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <b>Joyce Chan</b>
+  <ul>
+    <li><a class="l" href="#about">關於我</a></li>
+    <li><a class="l" href="#exp">經歷</a></li>
+    <li><a class="l" href="#club">社團經營</a></li>
+    <li><a class="l" href="#projects">專題與競賽</a></li>
+    <li><a class="l" href="#global">國際與志工</a></li>
+    <li><a class="l" href="#skills">技能</a></li>
+    <li><a class="l" href="#future">生涯規劃</a></li>
+    <li><a class="l" href="#proof">證明文件</a></li>
+  </ul>
+</div></nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <h1>詹芷菱<span>Chih-Ling (Joyce) Chan</span></h1>
+      <p class="sub">東吳大學企業管理學系・資料科學系輔系<br>商業分析社社長｜ASUS HQ Digital Content Strategy &amp; Social Media Marketing Intern</p>
+      <p class="sub2">習慣先傾聽再行動，對細節很堅持，遇到困難也不輕易放棄。</p>
+    </div>
+    <div class="portrait"><img src="img/portrait.jpg" alt="詹芷菱 Joyce Chan 形象照"></div>
+  </div>
+</header>
+
+
+<!-- ABOUT -->
+<section id="about"><div class="wrap">
+  <div class="eyebrow">About</div>
+  <h2>關於我</h2>
+  <div class="about rv">
+    <div>
+      <p class="abt">我是東吳大學企業管理學系的學生。讀企管時，我發現課程什麼都碰一點，卻沒有一樣真正學精。我不想畢業時只是「什麼都懂一點」，所以大二開始，我去找學校有哪些資源可以補上這一塊：先申請金融科技學程和跨域創新創業第二專長，後來又選了資料科學系當輔系。</p>
+      <p class="abt">這條路比較辛苦，商管課之外還要另外啃程式和資料結構，但我沒有因此放鬆，資料科學系的課一直維持在班上前三名。有了這些底子，我開始把學到的東西拿到真實的環境裡試：擔任七間企業的校園大使，在商業分析社擔任社長，大四也進入 ASUS 總部，負責數位內容策略與社群行銷。看數據的時候，我會提醒自己，數字背後是一個一個真實的人。</p>
+    </div>
+    <div class="edu">
+      <div><b>東吳大學 企業管理學系</b><span>2023 – 現在｜主修</span></div>
+      <div><b>東吳大學 資料科學系</b><span>2024 – 現在｜輔系</span></div>
+      <div><b>金融科技學分學程・跨域創新創業</b><span>學分學程 &amp; 第二專長</span></div>
+      <div><b>語言與證照</b><span>TOEIC 795｜SSE 程式語言證照（Python）</span></div>
+    </div>
+  </div>
+</div></section>
+
+<!-- EXPERIENCE -->
+<section id="exp" style="background:#fff"><div class="wrap">
+  <div class="eyebrow">Experience</div>
+  <h2>實習與校園大使經歷</h2>
+  <p class="lead">校園大使、社團與實習經歷。</p>
+  <div class="tl rv">
+    <article class="now"><div class="when">2026.07 – 現在</div>
+      <h3>ASUS <small>｜HQ Digital Content Strategy &amp; Social Media Marketing Intern</small></h3>
+      <ul><li>做 SEO 關鍵字研究，並分析競品與 KOL 的數據來判斷市場趨勢；參與 ASUS Blog 網站搬遷與內容策略調整，用流量等數字檢視成效。</li>
+      <li>把 AI 工具導入內容製作和關鍵字研究的流程，縮短跨團隊協作與企劃產出的時間；也負責客製化公關專案的規劃與執行。</li></ul></article>
+    <article><div class="when">2025.12 – 2026.05</div>
+      <h3>Microsoft <small>｜校園大使</small></h3>
+      <ul><li>推廣 M365 Copilot，並在 Mi Signal 專案組用長短影音推廣微軟實習計畫，觸及約 <b>10 萬人</b>，最後以<b>第 5 名</b>畢業。</li></ul></article>
+    <article><div class="when">2025.07 – 現在</div>
+      <h3>東吳大學商業分析社 <small>｜社長</small></h3>
+      <ul><li><b>2025.07 – 2026.06｜社長兼人資長：</b>優化招募標準與說明會，社員轉換率 <b>69% → 92%</b>。</li>
+      <li><b>2026.06 – 現在｜社長：</b>統籌社團整體營運與跨部門協調。</li>
+      <li>帶領專案組完成與味全龍球團之產學合作。</li></ul></article>
+    <article><div class="when">2025.07 – 2025.12</div>
+      <h3>ASUS x Dcard <small>｜Campus Ambassador</small></h3>
+      <ul><li>負責產品的校園推廣，也參加 Dcard 的短影音工作坊，學習從圖文到短影音的內容製作。</li></ul></article>
+    <article><div class="when">2025.07 – 2025.08</div>
+      <h3>Teamsworld Innovation <small>｜校園大使</small></h3>
+      <ul><li>擔任社群媒體行銷實習生，參與企業的社群經營；也實際參訪當地製造業並協助社群行銷，成效比去年成長 <b>20%</b>。</li></ul></article>
+    <article><div class="when">2025.04 – 2025.10</div>
+      <h3>Study bar <small>｜校園大使</small></h3>
+      <ul><li>負責雇主品牌推廣，協助品牌在校園內曝光。</li></ul></article>
+    <article><div class="when">2025.04 – 2025.08</div>
+      <h3>台灣數位外交協會 <small>｜校園大使</small></h3>
+      <ul><li>參與「公民外交行動特展」，並受邀至美國在台協會（AIT）以英文參與外交談判模擬工作坊。</li></ul></article>
+    <article><div class="when">2023.05 – 現在</div>
+      <h3>Overseas Purchasing Agent <small>｜創辦人</small></h3>
+      <ul><li>經營 LINE 與 IG 粉絲專頁；發想行銷計畫、設計廣告與投放、塑造品牌理念，並以贈品與滿額折扣促進購買、落實精簡包裝。</li></ul></article>
+  </div>
+</div></section>
+
+<!-- CLUB -->
+<section id="club"><div class="wrap">
+  <div class="eyebrow">Leadership</div>
+  <h2>社團經營：商業分析社</h2>
+  <p class="lead">擔任東吳大學商業分析社社長。</p>
+
+  <div class="bac rv">
+    <span class="badge gold">114 學年度成果（2025.07 – 2026.06）</span>
+    <h3>東吳大學商業分析社</h3>
+    <div class="role">社長兼人資長（2025.07 – 2026.06）｜Grow with Insight, Lead with Heart</div>
+    <div class="kp">
+      <div><b>26</b><small>全學年活動場次</small></div>
+      <div><b>46 / 38</b><small>上／下學期社員規模</small></div>
+      <div><b>91.2%</b><small>技術課程平均滿意度</small></div>
+      <div><b>100%</b><small>專案成果實作產出率</small></div>
+    </div>
+    <div class="cols">
+      <div>
+        <h4>四大核心培訓模組</h4>
+        <ul>
+          <li><b>基礎工具與數據技術（10 場）</b>：Excel、SQL、Tableau、Python 與統計</li>
+          <li><b>專案實作與輔導（5 場）</b>：專案發表會、一日數據分析營、Mentor 與 Clinic 雙軌診療</li>
+          <li><b>職涯探索與跨界講座（8 場）</b>：校友 Coffee Chat、產業職涯社課、跨界公開講座</li>
+          <li><b>企業參訪與組織培育（3 場）</b>：蝦皮購物台北總部、新芽網路、幹部遴選研習</li>
+        </ul>
+      </div>
+      <div>
+        <h4>我做的關鍵決策</h4>
+        <ul>
+          <li><b>招募：</b>先想同學為什麼不敢報名——怕沒有程式基礎、怕社團太嚴肅。所以我們到班宣傳，辦經驗圓桌，也拍短影音告訴大家「不會寫程式也沒關係」，轉換率從 69% 提升到 92%。</li>
+          <li><b>課程：</b>每堂課提前 2–3 個月和講師開會，逐頁看簡報，請講師把專有名詞換成學生聽得懂的說法。</li>
+          <li><b>留住社員：</b>除了出席保證金制度，也要求幹部和社員一對一面談，不只問進度，也聊他們對職涯和課業的煩惱。</li>
+          <li><b>傳承：</b>邀請東吳畢業的學長姐回來分享，也建立公開的幹部遴選制度。</li>
+        </ul>
+      </div>
+    </div>
+    <div class="gal">
+      <button data-g="club"><img loading="lazy" src="img/a000.jpg" alt="商業分析社活動大合照"></button>
+      <button data-g="club"><img loading="lazy" src="img/a002.jpg" alt="味全龍球團合作"></button>
+      <button data-g="club"><img loading="lazy" src="img/a001.jpg" alt="社團負責人證明"></button>
+    </div>
+    <p class="src">＊數據出自「東吳大學商業分析社 114 學年度活動成果總覽」（社團成果報告）。</p>
+  </div>
+
+  <div class="proj rv">
+    <div class="pbody">
+      <span class="badge">產學合作</span>
+      <h3>味全龍球團 × 商業分析社</h3>
+      <div class="role">專案組組長</div>
+      <div class="star">
+        <p><b>情境</b>業界常把學生社團看成「辦家家酒」，我們想靠實力爭取一次真正的合作機會。</p>
+        <p><b>行動</b>先花很多時間研究球團在年輕球迷社群經營上的困難，再用票務和會員成長的數據做分析。</p>
+        <p><b>成果</b>我們向球團高層提案，策略獲得認可，球團<b>實際採用</b>。</p>
+      </div>
+    </div>
+    <div class="gal"><button data-g="wei"><img loading="lazy" src="img/a002.jpg" alt="味全龍球團合影"></button></div>
+  </div>
+</div></section>
+
+<!-- PROJECTS -->
+<section id="projects" style="background:#fff"><div class="wrap">
+  <div class="eyebrow">Projects &amp; Competitions</div>
+  <h2>專題與競賽</h2>
+  <p class="lead">競賽與專案的角色和成果。</p>
+
+  <div class="proj rv">
+    <div class="pbody">
+      <span class="badge gold">全校第一名</span>
+      <h3>LINE BOT「今天也要喝到豹」</h3>
+      <div class="role">組長｜東吳大學資料科學系 LINE BOT 聊天機器人專題競賽</div>
+      <div class="star">
+        <p><b>目標</b>做一個 LINE 聊天機器人，幫大家解決「今天喝什麼」的選擇困難。</p>
+        <p><b>行動</b>用 Python 串接 API，結合地理資訊系統與網路爬蟲。我負責系統開發、架構與行銷企劃，也設計對話腳本。</p>
+        <p><b>成果</b>拿下<b>全校第一名</b>。</p>
+      </div>
+      <div class="kpis"><span>Python<b>API</b></span><span>GIS<b>+ 爬蟲</b></span></div>
+    </div>
+    <div class="gal contain two"><button data-g="bot"><img loading="lazy" src="img/a003.jpg" alt="第一名獎狀"></button><button data-g="bot"><img loading="lazy" src="img/a004.jpg" alt="今天也要喝到豹"></button></div>
+  </div>
+
+  <div class="proj rv">
+    <div class="pbody">
+      <span class="badge">商業競賽</span>
+      <h3>經鼎盃 EMBA 營利模式競賽</h3>
+      <div class="role">組員｜Business Model Prize 2024</div>
+      <div class="star">
+        <p><b>題目</b>無線充電產品的行銷規劃與執行，主題是永續與智慧裝置。</p>
+        <p><b>行動</b>我負責分析客戶需求和競爭對手的策略，並選擇社群媒體作為主要廣告管道，用數據工具看成效、持續調整。</p>
+      </div>
+      <div class="kpis"><span><b>+30%</b>預估廣告點擊率</span><span><b>+15%</b>預估客戶轉換率</span><span><b>+50%</b>預估社群追隨者</span><span><b>+20%</b>預估季度銷售額</span></div>
+    </div>
+    <div class="gal contain"><button data-g="bmp"><img loading="lazy" src="img/a023.jpg" alt="經鼎盃競賽海報"></button></div>
+  </div>
+
+  <div class="proj rv">
+    <div class="pbody">
+      <span class="badge gold">第三名</span>
+      <h3>長瑩科技 Space Ark Bio 雇主品牌短影音</h3>
+      <div class="role">組長・執行者（主題發想、拍攝、剪輯）</div>
+      <div class="star">
+        <p><b>挑戰</b>怎麼讓真人拍攝和 AI 生成的畫面接在一起，看起來自然。</p>
+        <p><b>行動</b>先寫詳細的分鏡腳本，剪輯時用多層次轉場和色彩校正，讓兩種素材銜接起來。</p>
+        <p><b>成果</b>獲得<b>第三名</b>。</p>
+      </div>
+    </div>
+    <div class="gal vidg"><div class="vid"><iframe src="https://drive.google.com/file/d/1Ni6GwOSXukx92oLc63qPOGDn_uIvWXpr/preview" title="Space Ark Bio 雇主品牌短影音" allow="autoplay" allowfullscreen loading="lazy"></iframe></div><a class="vlink" href="https://drive.google.com/file/d/1Ni6GwOSXukx92oLc63qPOGDn_uIvWXpr/view" target="_blank" rel="noopener">▶ 在新分頁觀看影片</a><button data-g="ark"><img loading="lazy" src="img/a012.jpg" alt="成果發表合照"></button><button data-g="ark"><img loading="lazy" src="img/a013.jpg" alt="與組員合照"></button><button data-g="ark"><img loading="lazy" src="img/a014.jpg" alt="剪輯過程"></button></div>
+  </div>
+
+  <div class="proj rv">
+    <div class="pbody">
+      <span class="badge">跨域・跨國</span>
+      <h3>永續與跨界協作專案</h3>
+      <div class="star">
+        <p><b>綠色金科</b>我擔任跨科系團隊的組長。大家背景不同，溝通常有落差，所以我先和組員訂出共同的專案用語和合作方式。我們設計的「全線路綠色金科系統」整合碳排管理、合規審查與碳權交易，並用大數據和 AI 做長期減碳追蹤。</p>
+        <p><b>NUSA Rail</b>和日本立命館亞洲太平洋大學（APU）的學生合作，為虛擬企業 NUSA Rail 規劃循環經濟策略。我擔任主要協調者，處理時差、統一共用時程，最後順利完成策略發表並獲得佳績。</p>
+      </div>
+    </div>
+    <div class="gal contain two"><button data-g="gf"><img loading="lazy" src="img/a011.jpg" alt="綠色金科系統簡報"></button><button data-g="gf"><img loading="lazy" src="img/a010.jpg" alt="APU COIL 結業證明"></button></div>
+  </div>
+</div></section>
+
+<!-- GLOBAL & VOLUNTEER -->
+<section id="global"><div class="wrap">
+  <div class="eyebrow">Global &amp; Service</div>
+  <h2>國際視野與服務</h2>
+  <p class="lead">國際營隊、外交模擬與英語志工。</p>
+  <div class="cards rv">
+    <div class="card"><div class="pair"><button data-g="acuca"><img loading="lazy" src="img/a006.jpg" alt="ACUCA 2025 日本同志社大學"></button><button data-g="acuca"><img loading="lazy" src="img/a007.jpg" alt="ACUCA 營隊活動"></button></div><div class="cb"><h3>ACUCA 國際學生營隊</h3><div class="role">東吳大學代表｜2025 日本同志社大學・2026 台灣中原大學</div><p>連續兩年獲選為東吳大學代表。2025 年到同志社大學參加以宗教與人工智慧為主題的營隊，和各國代表討論 AI 倫理，也和台灣代表團一起策劃台灣棒球文化的介紹；2026 年在中原大學再次代表學校參加。</p></div></div>
+    <div class="card"><button data-g="ait"><img loading="lazy" src="img/a015.jpg" alt="AIT 外交談判模擬"></button><div class="cb"><h3>AIT 外交談判模擬</h3><div class="role">台灣數位外交協會校園大使</div><p>受邀到美國在台協會，全程用英文參加外交談判模擬工作坊，練習從不同立場想事情，再找出各方都能接受的做法。</p></div></div>
+    <div class="card"><div class="pair"><button data-g="vol"><img loading="lazy" src="img/a024.jpg" alt="暑期美語品格營"></button><button data-g="vol"><img loading="lazy" src="img/a026.jpg" alt="惠明盲校英語課"></button></div><div class="cb"><h3>「超酷的愛」暑期美語品格營</h3><div class="role">志工｜2023 – 2026，每年暑假｜含台中市惠明盲校</div><p>每年暑假到台灣中部教英文，和台美夥伴一起設計生活對話、文化體驗、桌遊與歌曲課程。在惠明盲校，我們為視障學生親手製作英語觸覺教材，包括點字與浮雕字母單字卡，並用點讀筆把情境變成可以觸摸的內容。</p></div></div>
+    <div class="card"><div class="pair vp"><div class="vid"><iframe src="https://www.youtube.com/embed/NA5i2wBQzCE" title="Mi Signal" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div><button data-g="msft"><img loading="lazy" src="img/a020.jpg" alt="Microsoft 校園大使"></button></div><div class="cb"><h3>Microsoft 未來生涯體驗計畫</h3><div class="role">校園大使｜第 5 名畢業</div><p>推廣 M365 Copilot，將它定位為「AI 生產力助手」；在 Mi Signal 專案組負責影音企劃到後製剪輯，長短影音策略觸及約 10 萬人。</p><a class="lk" href="https://www.instagram.com/p/DXmJPb-CRnE/" target="_blank" rel="noopener">查看 Copilot 主貼文（IG）→</a> <a class="lk" href="https://youtu.be/NA5i2wBQzCE" target="_blank" rel="noopener" style="margin-left:12px">▶ 在 YouTube 觀看</a></div></div>
+  </div>
+</div></section>
+
+<!-- SKILLS -->
+<section id="skills" style="background:#fff"><div class="wrap">
+  <div class="eyebrow">Skills</div>
+  <h2>技能與專長</h2>
+  <div class="skills rv" id="sk">
+    <div>
+      <div class="bar"><div><span>Python（已考取 SSE 程式語言證照）</span><span>90%</span></div><div class="t"><i style="--w:90%"></i></div></div>
+      <div class="bar"><div><span>Excel・PowerPoint・Word</span><span>85%</span></div><div class="t"><i style="--w:85%"></i></div></div>
+      <div class="bar"><div><span>Power BI・SQL</span><span>80%</span></div><div class="t"><i style="--w:80%"></i></div></div>
+      <p style="color:var(--muted);font-size:14px;margin-top:6px">語言：中文（母語）｜英文 TOEIC 795</p>
+    </div>
+    <div>
+      <div class="chips" style="margin-top:0">
+        <span class="chip">Management</span><span class="chip">Creativity</span><span class="chip">Digital Marketing</span><span class="chip">Negotiation</span><span class="chip">Critical Thinking</span><span class="chip">Leadership</span><span class="chip">Data Analysis</span><span class="chip">Human Resource</span><span class="chip">SEO 關鍵字研究</span><span class="chip">短影音剪輯</span>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<!-- FUTURE -->
+<section id="future"><div class="wrap">
+  <div class="eyebrow">Next Steps</div>
+  <h2>未來生涯規劃</h2>
+  <div class="plan rv">
+    <div><small>SHORT TERM</small><h3>實習轉正</h3><p>畢業後爭取在 ASUS 實習轉正，先在業界待一年，累積第一線的實務經驗。</p></div>
+    <div><small>MID TERM</small><h3>出國念商業分析研究所</h3><p>工作一年後，申請國外的商業分析相關研究所，學習國際市場怎麼把科技和商業決策結合。</p></div>
+    <div><small>LONG TERM</small><h3>當技術與創意之間的橋樑</h3><p>成為數據分析師或專案經理，在工程團隊和行銷創意團隊之間溝通，把技術轉成人真的用得到的服務。</p></div>
+  </div>
+</div></section>
+
+<!-- PROOF -->
+<section id="proof" style="background:#fff"><div class="wrap">
+  <div class="eyebrow">Evidence</div>
+  <h2>獎狀與證明文件</h2>
+  <p class="lead">點擊圖片可放大檢視。</p>
+  <div class="certs rv">
+    <button data-g="cert"><img loading="lazy" src="img/a003.jpg" alt=""><span>LINE BOT 第一名</span></button>
+    <button data-g="cert"><img loading="lazy" src="img/a001.jpg" alt=""><span>社團負責人證明</span></button>
+    <button data-g="cert"><img loading="lazy" src="img/a009.jpg" alt=""><span>ACUCA 參與證書</span></button>
+    <button data-g="cert"><img loading="lazy" src="img/a010.jpg" alt=""><span>APU COIL 證明</span></button>
+    <button data-g="cert"><img loading="lazy" src="img/a017.jpg" alt=""><span>數位外交協會表現優異證書</span></button>
+    <button data-g="cert"><img loading="lazy" src="img/a027.jpg" alt=""><span>服務證明 2025</span></button>
+    <button data-g="cert"><img loading="lazy" src="img/a028.jpg" alt=""><span>服務證明 2024</span></button>
+    <button data-g="cert"><img loading="lazy" src="img/a029.jpg" alt=""><span>服務證明 2023</span></button>
+  </div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+  <h2>謝謝您的時間</h2>
+  <p>歡迎來信或透過社群聯絡我。</p>
+  <div class="btns">
+    <a class="btn p" href="mailto:chanjoyce0731@gmail.com">✉ chanjoyce0731@gmail.com</a>
+    <a class="btn g" href="https://www.instagram.com/joyceee_0731" target="_blank" rel="noopener">Instagram @joyceee_0731</a>
+    <a class="btn g" href="https://www.linkedin.com/in/chih-ling-chan-474a07365" target="_blank" rel="noopener">LinkedIn</a>
+  </div>
+</div></section>
+<footer>© 詹芷菱 Joyce Chan｜獎學金面試補充資料</footer>
+
+<div id="lb" role="dialog" aria-modal="true" aria-label="圖片檢視"><button class="x" aria-label="關閉">✕</button><button class="pv" aria-label="上一張">‹</button><img alt=""><button class="nx" aria-label="下一張">›</button></div>
+
+<script>
+// reveal
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in','on-view');io.unobserve(e.target)}}),{threshold:0,rootMargin:"0px 0px -8% 0px"});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+// nav highlight
+const links=[...document.querySelectorAll('nav a.l')];
+const so=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id))}),{rootMargin:'-45% 0px -50% 0px'});
+document.querySelectorAll('section[id]').forEach(s=>so.observe(s));
+// lightbox
+const lb=document.getElementById('lb'),lbi=lb.querySelector('img');let list=[],idx=0;
+const show=()=>{const im=list[idx].querySelector('img');lbi.src=im.src;lbi.alt=im.alt};
+document.querySelectorAll('button[data-g]').forEach(b=>b.addEventListener('click',()=>{
+  list=[...document.querySelectorAll('button[data-g="'+b.dataset.g+'"]')];idx=list.indexOf(b);show();lb.classList.add('open')}));
+const close=()=>lb.classList.remove('open'),step=d=>{idx=(idx+d+list.length)%list.length;show()};
+lb.querySelector('.x').onclick=close;lb.querySelector('.pv').onclick=e=>{e.stopPropagation();step(-1)};lb.querySelector('.nx').onclick=e=>{e.stopPropagation();step(1)};
+lb.addEventListener('click',e=>{if(e.target===lb)close()});
+addEventListener('keydown',e=>{if(!lb.classList.contains('open'))return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')step(-1);if(e.key==='ArrowRight')step(1)});
+</script>
+</body>
+</html>
